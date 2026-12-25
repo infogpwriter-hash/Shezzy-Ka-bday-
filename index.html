@@ -5,263 +5,410 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>For My Favourite Person ♡</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
 <style>
 :root{
  --pink:#c2185b;
- --deep:#8e1748;
+ --deep:#85123f;
  --rose:#e7a1b6;
  --beige:#f3e7dc;
  --cream:#fff9f3;
  --ink:#49313b;
 }
+
 *{box-sizing:border-box}
+
 html{scroll-behavior:smooth}
+
 body{
- margin:0;background:var(--beige);color:var(--ink);
+ margin:0;
+ background:var(--beige);
+ color:var(--ink);
  font-family:'DM Sans',sans-serif;
  overflow-x:hidden;
 }
+
 body:before{
- content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
- background:radial-gradient(ellipse at 15% 15%,#f8cbd8 0,transparent 40%),
- radial-gradient(ellipse at 85% 75%,#e9b9c8 0,transparent 38%),
+ content:"";
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:-1;
+ background:
+ radial-gradient(ellipse at 10% 10%,#f8cbd8 0,transparent 42%),
+ radial-gradient(ellipse at 90% 80%,#e9b9c8 0,transparent 40%),
  linear-gradient(135deg,#f8eee5,#f1dce0);
 }
+
 .petal{
- position:fixed;top:-30px;z-index:2;pointer-events:none;
- color:#c2185b;opacity:.35;
+ position:fixed;
+ top:-30px;
+ z-index:2;
+ pointer-events:none;
+ color:#c2185b;
+ opacity:.3;
  animation:fall linear infinite;
 }
+
 @keyframes fall{
  to{transform:translateY(110vh) rotate(300deg);opacity:0}
 }
+
 .hero{
- min-height:100svh;padding:65px 22px;
- display:flex;flex-direction:column;align-items:center;
- justify-content:center;text-align:center;position:relative;
+ min-height:100svh;
+ padding:65px 22px;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ position:relative;
  overflow:hidden;
  background:linear-gradient(145deg,#f5e4dcdd,#f5d8e3dd);
 }
+
 .hero:before,.hero:after{
- content:"";position:absolute;border:1px solid #c2185b35;
- border-radius:50%;width:300px;height:300px;
+ content:"";
+ position:absolute;
+ border:1px solid #c2185b35;
+ border-radius:50%;
+ width:300px;
+ height:300px;
  animation:pulse 7s ease-in-out infinite;
 }
-.hero:after{width:390px;height:390px;animation-delay:2s}
-@keyframes pulse{50%{transform:scale(1.12);opacity:.3}}
+
+.hero:after{
+ width:390px;
+ height:390px;
+ animation-delay:2s;
+}
+
+@keyframes pulse{
+ 50%{transform:scale(1.12);opacity:.3}
+}
+
 .eyebrow{
- letter-spacing:5px;text-transform:uppercase;
- color:var(--pink);font-size:10px;font-weight:600;
+ letter-spacing:4px;
+ text-transform:uppercase;
+ color:var(--pink);
+ font-size:10px;
+ font-weight:600;
  animation:fade 1.5s both;
 }
-h1,h2,h3{font-family:'Cormorant Garamond',serif}
+
+h1,h2,h3{
+ font-family:'Cormorant Garamond',serif;
+}
+
 .hero h1{
- position:relative;margin:25px 0 12px;
- font-size:clamp(55px,14vw,88px);line-height:.92;
- font-weight:600;color:var(--deep);
+ position:relative;
+ margin:25px 0 12px;
+ font-size:clamp(55px,14vw,88px);
+ line-height:.92;
+ font-weight:600;
+ color:var(--deep);
  text-shadow:2px 5px 18px #9e315044;
  animation:rise 1.3s .2s both;
 }
+
 .hero .intro{
  font-family:'Cormorant Garamond',serif;
- font-size:23px;line-height:1.6;color:#714354;
+ font-size:23px;
+ line-height:1.6;
+ color:#714354;
  animation:rise 1.3s .5s both;
 }
+
 .scroll{
- margin-top:35px;color:var(--pink);font-size:10px;
- letter-spacing:3px;animation:bob 2s infinite;
+ margin-top:35px;
+ color:var(--pink);
+ font-size:10px;
+ letter-spacing:3px;
+ animation:bob 2s infinite;
 }
-@keyframes bob{50%{transform:translateY(8px)}}
+
+@keyframes bob{
+ 50%{transform:translateY(8px)}
+}
+
 @keyframes rise{
  from{opacity:0;transform:translateY(35px)}
  to{opacity:1;transform:translateY(0)}
 }
-@keyframes fade{from{opacity:0}to{opacity:1}}
-section{
- max-width:760px;margin:auto;padding:95px 25px;
+
+@keyframes fade{
+ from{opacity:0}
+ to{opacity:1}
 }
+
+section{
+ max-width:760px;
+ margin:auto;
+ padding:85px 22px;
+}
+
 .card{
- position:relative;padding:38px 27px;
- border:1px solid #c2185b26;border-radius:5px;
- background:linear-gradient(145deg,#fffaf5eF,#f8e7e8eF);
- box-shadow:0 18px 50px #8e17481b,0 3px 10px #8e174812;
+ position:relative;
+ padding:38px 27px;
+ border:1px solid #c2185b30;
+ border-radius:8px;
+ background:linear-gradient(145deg,#fffaf5f5,#f8e7e8f5);
+ box-shadow:0 18px 50px #8e174825,0 3px 10px #8e174812;
  overflow:hidden;
 }
+
 .card:before{
- content:"";position:absolute;top:0;left:0;
- width:5px;height:100%;background:linear-gradient(var(--pink),#e9a8bb);
+ content:"";
+ position:absolute;
+ top:0;
+ left:0;
+ width:5px;
+ height:100%;
+ background:linear-gradient(var(--pink),#e9a8bb);
 }
+
 .section-no{
- color:var(--pink);font-size:10px;
- letter-spacing:4px;font-weight:600;
+ color:var(--pink);
+ font-size:10px;
+ letter-spacing:3px;
+ font-weight:600;
 }
+
 h2{
  font-size:clamp(39px,10vw,55px);
- color:var(--deep);margin:13px 0 23px;
- line-height:1;text-shadow:1px 3px 12px #9e315022;
+ color:var(--deep);
+ margin:13px 0 23px;
+ line-height:1;
+ text-shadow:1px 3px 12px #9e315022;
 }
+
 .rule{
- width:55px;height:2px;
+ width:55px;
+ height:2px;
  background:linear-gradient(90deg,var(--pink),#e9a8bb);
  margin:25px 0;
 }
+
 .copy{
- white-space:pre-line;font-size:14px;
- line-height:2.05;color:#694c59;
+ white-space:pre-line;
+ font-size:14px;
+ line-height:2;
+ color:#694c59;
 }
-.copy strong{color:var(--deep);font-weight:600}
-.quote{
- margin:30px 0 0;padding:20px;
- border-left:2px solid var(--pink);
- background:#f5dce4;color:var(--deep);
- font-family:'Cormorant Garamond',serif;
- font-size:25px;font-weight:600;
-}
+
 .last{
  text-align:center;
  background:linear-gradient(145deg,#f7dce5,#f5e8dd);
 }
+
 .last .card:before{display:none}
+
 .last h2{font-size:52px}
+
 .birthday{
- color:var(--pink);font-family:'Cormorant Garamond',serif;
- font-weight:700;font-size:30px;line-height:1.35;
+ color:var(--pink);
+ font-family:'Cormorant Garamond',serif;
+ font-weight:700;
+ font-size:clamp(27px,7vw,34px);
+ line-height:1.4;
  text-shadow:1px 3px 12px #c2185b35;
 }
+
 footer{
- text-align:center;padding:55px 20px 70px;
- color:var(--deep);font-family:'Cormorant Garamond',serif;
+ text-align:center;
+ padding:55px 20px 70px;
+ color:var(--deep);
+ font-family:'Cormorant Garamond',serif;
  font-size:25px;
 }
+
 .reveal{
- opacity:0;transform:translateY(35px);
+ opacity:0;
+ transform:translateY(35px);
  transition:opacity .9s ease,transform .9s ease;
 }
-.reveal.show{opacity:1;transform:translateY(0)}
+
+.reveal.show{
+ opacity:1;
+ transform:translateY(0);
+}
+
 @media(min-width:650px){
- section{padding:110px 35px}
+ section{padding:105px 35px}
  .card{padding:55px 60px}
  .copy{font-size:16px}
 }
+
 @media(prefers-reduced-motion:reduce){
- *,*:before,*:after{animation:none!important;transition:none!important}
+ *,*:before,*:after{
+  animation:none!important;
+  transition:none!important;
+ }
  .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
+
 <body>
 
 <div class="hero">
- <div class="eyebrow">a little surprise, made with love</div>
+ <div class="eyebrow">just a little something for you ♡</div>
+
  <h1>meri jaan,<br>this is for you.</h1>
+
  <div class="intro">
- i love you so much<br>
+ i love you so so much!!<br>
  my favourite person<br>
  the best person for me<br>
  the bestest man for me<br>
  aur meri sabse pyaari khwahish ♡
  </div>
+
  <div class="scroll">SCROLL TO OPEN ↓</div>
 </div>
 
+
 <section class="reveal">
  <div class="card">
+
   <div class="section-no">01 — A LITTLE NOTE FOR YOU</div>
   <h2>A little note for you</h2>
   <div class="rule"></div>
-  <div class="copy">meri jaan,
 
-main chahti thi ke tumhara birthday thora special bana sakun, chahe hum abhi door hain... isliye ye choti si website banayi hai, sirf tumhare liye 🥹
+  <div class="copy">meri jaannn.....
 
-I want you to know how much I appreciate you. Tumhari choti choti efforts, tumhara time, tumhari mehnat... main sab notice karti hoon.
+pata hai, main chahti thi ke tumhara birthday thora sa special banaun... aur kyun na banaun bhala!! it's your dayyy 😭💗
 
-I am genuinely so proud of how hard you work. Mujhe tumhari potential par bohat yaqeen hai. I know tum bohat kuch kar sakte ho, aur main hamesha tumhare liye dua karti hoon.
+abhi hum door hain toh socha tumhare liye kuch aisa karun jo sirf tumhara ho... isliye ye choti si website banayi hai. i hope tumhein achi lagegi 🥹
 
-Tumhare paas jo bhi ho ya na ho, achay waqt mein ya mushkil waqt mein, main tumhare saath rehna chahti hoon... bas Allah ne chaha toh 🤍
+aur suno, tumhari choti choti efforts, tumhara time, tumhari mehnat... main notice karti hoon, sab kuch!! shayad har baar bolti nahi hoon lekin mujhe pata hota hai.
 
-I believe in you, I trust you, and I will always want to see you happy and successful.
+mujhe tum par bohat yaqeen hai. i know tum bohat kuch kar sakte ho aur main genuinely chahti hoon ke tum apni life mein woh sab achieve karo jo tum chahte ho.
 
-Allah tumhein woh sab de jo tumhare dil mein hai 🌷</div>
+aur chahe tumhare paas kitna kuch ho ya kuch bhi na ho... achay waqt mein ho ya mushkil waqt mein... main tumhare saath rehna chahti hoon. bas Allah ne chaha toh 🤍
+
+main hamesha tumhein khush, successful aur apne liye proud feel karte dekhna chahti hoon...
+
+Allah tumhein woh sab de jo tumhara dil chahta hai... aur us se bhi zyada!! 🌷</div>
+
  </div>
 </section>
 
+
 <section class="reveal">
  <div class="card">
+
   <div class="section-no">02 — THINGS I ADORE ABOUT YOU</div>
   <h2>Things I adore about you</h2>
   <div class="rule"></div>
-  <div class="copy">tumhara subah sabse pehle message karna... assalamualaikum, good morning, kya haal hai... mujhe feel karwata hai ke tum mujhe yaad karte ho 🥹
 
-meri narazgi, gussa, nakhre aur kabhi kabhi meri badtameezi tak bardasht kar lena...
+  <div class="copy">okayyy, ab tumhari tareef karne ki baari hai 😭💗
 
-main tumhein tum kehti hoon aur tum mujhe aap... pata nahi kyun, mujhe ye bohat pyaara lagta hai 😭
+sabse pehle tumhara subah subah message karna... assalamualaikum, good morning, kya haal hai... pata nahi kyun, lekin ye choti si cheez mujhe bohat special feel karwati hai. i love it!!
 
-tumhari honesty... tum sach bolte ho chahe us sach mein tum khud hi kyun na galat lag rahe ho. Tumhari loyalty aur trustworthiness mere liye bohat matter karti hai.
+meri narazgi, mera gussa, mere nakhre aur kabhi kabhi meri badtameezi tak bardasht kar lena... bhai itna sab kaun bardasht karta hai 😭
 
-tum doosre ladkon jaise nahi ho... tum ek achay insaan ho, family ko importance dete ho, relationships banana aur nibhana jaante ho. Auraton aur baron ki izzat karte ho, gusse mein bhi respect nahi bhoolte.
+aur ek baat!! main tumhein tum kehti hoon aur tum mujhe aap... mujhe ye baat itni pyaari lagti hai na, i can't even explain 😭
 
-meri opinions, meri marzi aur mera career tumhare liye important hain. Tum meri wishes ki respect karte ho aur mujhe support karte ho.
+tumhari honesty... tum sach bol dete ho chahe us sach mein tum khud hi kyun na galat lag rahe ho. aur tumhari loyalty aur trustworthiness... these things matter so much to me.
 
-aur jab main roti hui tumse baat shuru karti hoon, tum kisi na kisi tarah mujhe hansaa dete ho... chahe situation kitni bhi mushkil kyun na ho 🥹
+tum doosre ladkon jaise nahi ho. tum ek achay insaan ho, apni family ko importance dete ho, relationships ko banana bhi jaante ho aur nibhana bhi. auraton aur baron ki izzat karte ho... aur gusse mein bhi respect karna nahi bhoolte.
 
-tum kisi gem ki tarah nahi ho... YOU ARE A GEM... bilkul apni jagah ek gem... aur meri nazron mein tumse zyada qeemti koi nahi 💗🌷</div>
+mujhe ye bhi bohat acha lagta hai ke meri opinions, meri marzi aur mera career tumhare liye matter karta hai. tum meri wishes ki respect karte ho aur mujhe support karte ho.
+
+aur ye wali baat toh sabse pyaari hai... jab main tumse rote hue baat shuru karti hoon na, tum kisi na kisi tarah mujhe hansaa hi dete ho. chahe meri situation kitni bhi mushkil kyun na ho 🥹
+
+aur ab suno...
+
+tum kisi gem ki tarah nahi ho...
+
+YOU ARE A GEM!!!!
+
+bilkul apni jagah ek gem... aur meri nazron mein tumse zyada qeemti koi nahi 💗🌷</div>
+
  </div>
 </section>
+
 
 <section class="reveal">
  <div class="card">
+
   <div class="section-no">03 — THINGS I WANT YOU TO KNOW</div>
   <h2>Things I want you to know</h2>
   <div class="rule"></div>
-  <div class="copy">tum mere liye bohat, bohat special ho... main ne shayad kabhi kisi cheez ya kisi insaan ko itna nahi chaha jitna tumhein chahti hoon, tumhare saath rehna chahti hoon aur tumhein khush dekhna chahti hoon.
 
-jab main Allah se dua karti hoon ke woh tumhein mere liye behtareen banaye, toh ye bhi dua karti hoon ke mujhe tumhare liye behtareen banaye... main tumhara sukoon banna chahti hoon, tumhein kabhi hurt nahi karna chahti.
+  <div class="copy">meri jaan, ek baat bataun...
 
-jab tum travel karte ho toh fikr hoti rehti hai... khana khaya hoga? kahan ho? ghar safely pohanch gaye? Allah se bas tumhari hifazat ki dua karti rehti hoon.
+tum mere liye bohat bohat special ho. main ne shayad kabhi kisi cheez ya kisi insaan ko itna nahi chaha jitna tumhein chahti hoon... tumhare saath rehna chahti hoon, tumhein khush dekhna chahti hoon aur tumhari har choti bari khushi ka hissa banna chahti hoon.
 
-aur mujhe bilkul acha nahi lagta jab tum cold drinks peete ho 😭 tumhari health mere liye important hai... main chahti hoon tum healthy raho aur khush raho.
+jab main Allah se dua karti hoon na ke woh tumhein mere liye behtareen banaye, toh saath ye bhi kehti hoon ke mujhe bhi tumhare liye behtareen bana de... main tumhara sukoon banna chahti hoon, tumhein khush rakhna chahti hoon aur kabhi jaan boojh kar tumhara dil nahi dukhana chahti.
 
-tumhare saath mujhe sukoon milta hai. kabhi kabhi lagta hai agar tum mil jao toh mujhe aur kuch nahi chahiye... bas Allah mujhe ye blessing de aur mujhe zindagi bhar iska shukar ada karne wala banaye.
+aur jab tum travel karte ho toh meri fikrein shuru ho jati hain... khana khaya hoga? kahan ho? ghar safely pohanch gaye? 😭 Allah se bas yehi dua hoti hai ke tum jahan bhi ho, hamesha safe raho.
 
-aur meri dua sirf apne liye nahi... agar kabhi main tumhari zindagi mein na bhi rahun, tab bhi tum hamesha khush rehna. Tumhare bachpan ke saare dukh khatam hon, tum hamesha muskurate raho, log tumhari izzat karein aur tum Allah ke aur qareeb ho jao.
+aur pleaseeee cold drinks thori kam piya karo 😭 tumhari health bhi important hai bhai!! main chahti hoon tum healthy raho, khush raho aur apna khayal rakho.
 
-meri sabse bari dua tumhari hidayat hai... Allah tumhein apna pasandeeda banda banaye, tumse raazi ho jaye.
+tumhare saath mujhe ek alag hi sukoon milta hai... kabhi kabhi sochti hoon ke agar tum mil jao na toh mujhe aur kuch nahi chahiye hoga. bas Allah mujhe ye blessing de aur mujhe poori zindagi iska shukar ada karne ki taufeeq de 🥹
 
-tum kuch bhi kar sakte ho... you are a wonderful person, and I am so, so proud of you 🥹🤍</div>
+aur pata hai, meri duaein sirf apne liye nahi hain... agar kabhi main tumhari zindagi mein na bhi rahun, tab bhi main chahti hoon ke tum hamesha khush raho. tumhare bachpan ke saare dukh khatam hon, tumhare chehre par hamesha smile rahe, log tumhari izzat karein aur tum Allah ke aur qareeb ho jao.
+
+meri sabse bari dua tumhari hidayat hai... Allah tumhein apna pasandeeda banda banaye, tumse raazi ho aur tumhein hamesha apni rehmat mein rakhe 🤍
+
+aur ek baat aur... tum bohat kuch kar sakte ho. kabhi khud ko kam mat samajhna. you are a wonderful person and I am SO SO proud of you!!! 🥹</div>
+
  </div>
 </section>
+
 
 <section class="reveal last">
  <div class="card">
+
   <div class="section-no">04 — ONE LAST THING</div>
   <h2>One last thing...</h2>
   <div class="rule" style="margin:25px auto"></div>
-  <div class="copy">aur bas meri jaan, aakhir mein tumhein birthday ki bohat bohat mubarak ho...
 
-Allah tumhari zindagi ko hamesha khushiyon se bhar de, tumhare har achay khwab ko poora kare, tumhein woh sab kuch de jo tumhara dil chahta hai... tum hamesha hanste muskurate raho 🤍
+  <div class="copy">achaaa meri jaan, ab last mein bas itna sa kehna hai...
 
-meri ek choti si khwahish hai... ke tumhari saari birthdays mere saath guzrein... main tumhare paas hoon, tumhara sar kha rahi hoon aur tum mujhe bardasht kar rahe ho 😭💗
+I hope tumhara ye saal bohat acha guzre... Allah tumhari har achi khwahish poori kare, tumhein bohat saari khushiyan de, tumhein kamyabi de aur tumhare liye har mushkil asaan kare.
 
-Allah se dua hai ke meri ye khwahish bhi qabool ho jaye...
+hamesha hanste muskurate rehna... aur apna bohat bohat khayal rakha karo!! 🤍
 
-apna khayal rakha karo aur bohat zyada khush raha karo. Tumhara ek pagal sa insaan hai jo tumhari bohat fikr karta hai aur tumhare liye bohat duaein karta hai 🥹</div>
+aur pata hai, meri ek choti si khwahish hai...
+
+ke tumhari saari birthdays mere saath guzrein... main tumhare paas hoon, tumhara sar kha rahi hoon, tumhein tang kar rahi hoon aur tum mujhe bardasht kar rahe ho 😭💗
+
+Allah se bas yehi dua hai ke meri ye khwahish bhi qabool ho jaye... agli baar tumhara birthday aaye toh main sirf messages ke zariye nahi, balkay tumhare saath reh kar tumhein wish kar sakun 🥹
+
+aur suno, kabhi ye mat bhoolna ke tumhara ek pagal sa insaan hai jo tumhari bohat fikr karta hai, tumhare liye bohat duaein karta hai aur tumhein bohat bohat zyada chahta hai 😭💗
+
+tumhara sar khati rahun, tumhein tang karti rahun aur tumhari jaan bani rahun.....</div>
+
   <div class="rule" style="margin:30px auto"></div>
+
   <div class="birthday">
-   AT LASTTTT,<br>
+   AT LASTTTT!!!!<br>
    HAPPY HAPPY HAPPY BIRTHDAY<br>
-   MERI JAANNN 😭💗🌷<br>
+   MERI JAANNN 😭💗<br>
    YOU ARE THE BESTESTTT<br>
-   MERA SAB KUCH 🫂
+   MERA SAB KUCH 🫂🌷
   </div>
-  <p class="copy">aur dua karo ke tumhari saari birthdays mere saath guzrein aur main hamesha tumhara sar khati rahun, tumhein tang karti rahun 😭💗</p>
+
+  <p class="copy">
+   aur dua karo ke tumhari saari birthdays mere saath guzrein aur main hamesha tumhara sar khati rahun, tumhein tang karti rahun 😭💗
+  </p>
+
  </div>
 </section>
 
-<footer>made with all my love ♡</footer>
+
+<footer>
+ made with all my love ♡
+</footer>
+
 
 <script>
-const observer=new IntersectionObserver(entries=>{
+const observer = new IntersectionObserver(entries=>{
  entries.forEach(entry=>{
   if(entry.isIntersecting){
    entry.target.classList.add('show');
@@ -269,7 +416,10 @@ const observer=new IntersectionObserver(entries=>{
   }
  });
 },{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+document.querySelectorAll('.reveal').forEach(el=>{
+ observer.observe(el);
+});
 
 for(let i=0;i<13;i++){
  const p=document.createElement('div');
@@ -282,860 +432,6 @@ for(let i=0;i<13;i++){
  document.body.appendChild(p);
 }
 </script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>For My Favourite Person ♡</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
- --pink:#c2185b;
- --deep:#8e1748;
- --rose:#e7a1b6;
- --beige:#f3e7dc;
- --cream:#fff9f3;
- --ink:#49313b;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- margin:0;background:var(--beige);color:var(--ink);
- font-family:'DM Sans',sans-serif;
- overflow-x:hidden;
-}
-body:before{
- content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
- background:radial-gradient(ellipse at 15% 15%,#f8cbd8 0,transparent 40%),
- radial-gradient(ellipse at 85% 75%,#e9b9c8 0,transparent 38%),
- linear-gradient(135deg,#f8eee5,#f1dce0);
-}
-.petal{
- position:fixed;top:-30px;z-index:2;pointer-events:none;
- color:#c2185b;opacity:.35;
- animation:fall linear infinite;
-}
-@keyframes fall{
- to{transform:translateY(110vh) rotate(300deg);opacity:0}
-}
-.hero{
- min-height:100svh;padding:65px 22px;
- display:flex;flex-direction:column;align-items:center;
- justify-content:center;text-align:center;position:relative;
- overflow:hidden;
- background:linear-gradient(145deg,#f5e4dcdd,#f5d8e3dd);
-}
-.hero:before,.hero:after{
- content:"";position:absolute;border:1px solid #c2185b35;
- border-radius:50%;width:300px;height:300px;
- animation:pulse 7s ease-in-out infinite;
-}
-.hero:after{width:390px;height:390px;animation-delay:2s}
-@keyframes pulse{50%{transform:scale(1.12);opacity:.3}}
-.eyebrow{
- letter-spacing:5px;text-transform:uppercase;
- color:var(--pink);font-size:10px;font-weight:600;
- animation:fade 1.5s both;
-}
-h1,h2,h3{font-family:'Cormorant Garamond',serif}
-.hero h1{
- position:relative;margin:25px 0 12px;
- font-size:clamp(55px,14vw,88px);line-height:.92;
- font-weight:600;color:var(--deep);
- text-shadow:2px 5px 18px #9e315044;
- animation:rise 1.3s .2s both;
-}
-.hero .intro{
- font-family:'Cormorant Garamond',serif;
- font-size:23px;line-height:1.6;color:#714354;
- animation:rise 1.3s .5s both;
-}
-.scroll{
- margin-top:35px;color:var(--pink);font-size:10px;
- letter-spacing:3px;animation:bob 2s infinite;
-}
-@keyframes bob{50%{transform:translateY(8px)}}
-@keyframes rise{
- from{opacity:0;transform:translateY(35px)}
- to{opacity:1;transform:translateY(0)}
-}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-section{
- max-width:760px;margin:auto;padding:95px 25px;
-}
-.card{
- position:relative;padding:38px 27px;
- border:1px solid #c2185b26;border-radius:5px;
- background:linear-gradient(145deg,#fffaf5eF,#f8e7e8eF);
- box-shadow:0 18px 50px #8e17481b,0 3px 10px #8e174812;
- overflow:hidden;
-}
-.card:before{
- content:"";position:absolute;top:0;left:0;
- width:5px;height:100%;background:linear-gradient(var(--pink),#e9a8bb);
-}
-.section-no{
- color:var(--pink);font-size:10px;
- letter-spacing:4px;font-weight:600;
-}
-h2{
- font-size:clamp(39px,10vw,55px);
- color:var(--deep);margin:13px 0 23px;
- line-height:1;text-shadow:1px 3px 12px #9e315022;
-}
-.rule{
- width:55px;height:2px;
- background:linear-gradient(90deg,var(--pink),#e9a8bb);
- margin:25px 0;
-}
-.copy{
- white-space:pre-line;font-size:14px;
- line-height:2.05;color:#694c59;
-}
-.copy strong{color:var(--deep);font-weight:600}
-.quote{
- margin:30px 0 0;padding:20px;
- border-left:2px solid var(--pink);
- background:#f5dce4;color:var(--deep);
- font-family:'Cormorant Garamond',serif;
- font-size:25px;font-weight:600;
-}
-.last{
- text-align:center;
- background:linear-gradient(145deg,#f7dce5,#f5e8dd);
-}
-.last .card:before{display:none}
-.last h2{font-size:52px}
-.birthday{
- color:var(--pink);font-family:'Cormorant Garamond',serif;
- font-weight:700;font-size:30px;line-height:1.35;
- text-shadow:1px 3px 12px #c2185b35;
-}
-footer{
- text-align:center;padding:55px 20px 70px;
- color:var(--deep);font-family:'Cormorant Garamond',serif;
- font-size:25px;
-}
-.reveal{
- opacity:0;transform:translateY(35px);
- transition:opacity .9s ease,transform .9s ease;
-}
-.reveal.show{opacity:1;transform:translateY(0)}
-@media(min-width:650px){
- section{padding:110px 35px}
- .card{padding:55px 60px}
- .copy{font-size:16px}
-}
-@media(prefers-reduced-motion:reduce){
- *,*:before,*:after{animation:none!important;transition:none!important}
- .reveal{opacity:1;transform:none}
-}
-</style>
-</head>
-<body>
 
-<div class="hero">
- <div class="eyebrow">a little surprise, made with love</div>
- <h1>meri jaan,<br>this is for you.</h1>
- <div class="intro">
- i love you so much<br>
- my favourite person<br>
- the best person for me<br>
- the bestest man for me<br>
- aur meri sabse pyaari khwahish ♡
- </div>
- <div class="scroll">SCROLL TO OPEN ↓</div>
-</div>
-
-<section class="reveal">
- <div class="card">
-  <div class="section-no">01 — A LITTLE NOTE FOR YOU</div>
-  <h2>A little note for you</h2>
-  <div class="rule"></div>
-  <div class="copy">meri jaan,
-
-main chahti thi ke tumhara birthday thora special bana sakun, chahe hum abhi door hain... isliye ye choti si website banayi hai, sirf tumhare liye 🥹
-
-I want you to know how much I appreciate you. Tumhari choti choti efforts, tumhara time, tumhari mehnat... main sab notice karti hoon.
-
-I am genuinely so proud of how hard you work. Mujhe tumhari potential par bohat yaqeen hai. I know tum bohat kuch kar sakte ho, aur main hamesha tumhare liye dua karti hoon.
-
-Tumhare paas jo bhi ho ya na ho, achay waqt mein ya mushkil waqt mein, main tumhare saath rehna chahti hoon... bas Allah ne chaha toh 🤍
-
-I believe in you, I trust you, and I will always want to see you happy and successful.
-
-Allah tumhein woh sab de jo tumhare dil mein hai 🌷</div>
- </div>
-</section>
-
-<section class="reveal">
- <div class="card">
-  <div class="section-no">02 — THINGS I ADORE ABOUT YOU</div>
-  <h2>Things I adore about you</h2>
-  <div class="rule"></div>
-  <div class="copy">tumhara subah sabse pehle message karna... assalamualaikum, good morning, kya haal hai... mujhe feel karwata hai ke tum mujhe yaad karte ho 🥹
-
-meri narazgi, gussa, nakhre aur kabhi kabhi meri badtameezi tak bardasht kar lena...
-
-main tumhein tum kehti hoon aur tum mujhe aap... pata nahi kyun, mujhe ye bohat pyaara lagta hai 😭
-
-tumhari honesty... tum sach bolte ho chahe us sach mein tum khud hi kyun na galat lag rahe ho. Tumhari loyalty aur trustworthiness mere liye bohat matter karti hai.
-
-tum doosre ladkon jaise nahi ho... tum ek achay insaan ho, family ko importance dete ho, relationships banana aur nibhana jaante ho. Auraton aur baron ki izzat karte ho, gusse mein bhi respect nahi bhoolte.
-
-meri opinions, meri marzi aur mera career tumhare liye important hain. Tum meri wishes ki respect karte ho aur mujhe support karte ho.
-
-aur jab main roti hui tumse baat shuru karti hoon, tum kisi na kisi tarah mujhe hansaa dete ho... chahe situation kitni bhi mushkil kyun na ho 🥹
-
-tum kisi gem ki tarah nahi ho... YOU ARE A GEM... bilkul apni jagah ek gem... aur meri nazron mein tumse zyada qeemti koi nahi 💗🌷</div>
- </div>
-</section>
-
-<section class="reveal">
- <div class="card">
-  <div class="section-no">03 — THINGS I WANT YOU TO KNOW</div>
-  <h2>Things I want you to know</h2>
-  <div class="rule"></div>
-  <div class="copy">tum mere liye bohat, bohat special ho... main ne shayad kabhi kisi cheez ya kisi insaan ko itna nahi chaha jitna tumhein chahti hoon, tumhare saath rehna chahti hoon aur tumhein khush dekhna chahti hoon.
-
-jab main Allah se dua karti hoon ke woh tumhein mere liye behtareen banaye, toh ye bhi dua karti hoon ke mujhe tumhare liye behtareen banaye... main tumhara sukoon banna chahti hoon, tumhein kabhi hurt nahi karna chahti.
-
-jab tum travel karte ho toh fikr hoti rehti hai... khana khaya hoga? kahan ho? ghar safely pohanch gaye? Allah se bas tumhari hifazat ki dua karti rehti hoon.
-
-aur mujhe bilkul acha nahi lagta jab tum cold drinks peete ho 😭 tumhari health mere liye important hai... main chahti hoon tum healthy raho aur khush raho.
-
-tumhare saath mujhe sukoon milta hai. kabhi kabhi lagta hai agar tum mil jao toh mujhe aur kuch nahi chahiye... bas Allah mujhe ye blessing de aur mujhe zindagi bhar iska shukar ada karne wala banaye.
-
-aur meri dua sirf apne liye nahi... agar kabhi main tumhari zindagi mein na bhi rahun, tab bhi tum hamesha khush rehna. Tumhare bachpan ke saare dukh khatam hon, tum hamesha muskurate raho, log tumhari izzat karein aur tum Allah ke aur qareeb ho jao.
-
-meri sabse bari dua tumhari hidayat hai... Allah tumhein apna pasandeeda banda banaye, tumse raazi ho jaye.
-
-tum kuch bhi kar sakte ho... you are a wonderful person, and I am so, so proud of you 🥹🤍</div>
- </div>
-</section>
-
-<section class="reveal last">
- <div class="card">
-  <div class="section-no">04 — ONE LAST THING</div>
-  <h2>One last thing...</h2>
-  <div class="rule" style="margin:25px auto"></div>
-  <div class="copy">aur bas meri jaan, aakhir mein tumhein birthday ki bohat bohat mubarak ho...
-
-Allah tumhari zindagi ko hamesha khushiyon se bhar de, tumhare har achay khwab ko poora kare, tumhein woh sab kuch de jo tumhara dil chahta hai... tum hamesha hanste muskurate raho 🤍
-
-meri ek choti si khwahish hai... ke tumhari saari birthdays mere saath guzrein... main tumhare paas hoon, tumhara sar kha rahi hoon aur tum mujhe bardasht kar rahe ho 😭💗
-
-Allah se dua hai ke meri ye khwahish bhi qabool ho jaye...
-
-apna khayal rakha karo aur bohat zyada khush raha karo. Tumhara ek pagal sa insaan hai jo tumhari bohat fikr karta hai aur tumhare liye bohat duaein karta hai 🥹</div>
-  <div class="rule" style="margin:30px auto"></div>
-  <div class="birthday">
-   AT LASTTTT,<br>
-   HAPPY HAPPY HAPPY BIRTHDAY<br>
-   MERI JAANNN 😭💗🌷<br>
-   YOU ARE THE BESTESTTT<br>
-   MERA SAB KUCH 🫂
-  </div>
-  <p class="copy">aur dua karo ke tumhari saari birthdays mere saath guzrein aur main hamesha tumhara sar khati rahun, tumhein tang karti rahun 😭💗</p>
- </div>
-</section>
-
-<footer>made with all my love ♡</footer>
-
-<script>
-const observer=new IntersectionObserver(entries=>{
- entries.forEach(entry=>{
-  if(entry.isIntersecting){
-   entry.target.classList.add('show');
-   observer.unobserve(entry.target);
-  }
- });
-},{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-
-for(let i=0;i<13;i++){
- const p=document.createElement('div');
- p.className='petal';
- p.textContent='✿';
- p.style.left=Math.random()*100+'vw';
- p.style.animationDuration=(9+Math.random()*12)+'s';
- p.style.animationDelay=(-Math.random()*18)+'s';
- p.style.fontSize=(12+Math.random()*12)+'px';
- document.body.appendChild(p);
-}
-</script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>For My Favourite Person ♡</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
- --pink:#c2185b;
- --deep:#8e1748;
- --rose:#e7a1b6;
- --beige:#f3e7dc;
- --cream:#fff9f3;
- --ink:#49313b;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- margin:0;background:var(--beige);color:var(--ink);
- font-family:'DM Sans',sans-serif;
- overflow-x:hidden;
-}
-body:before{
- content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
- background:radial-gradient(ellipse at 15% 15%,#f8cbd8 0,transparent 40%),
- radial-gradient(ellipse at 85% 75%,#e9b9c8 0,transparent 38%),
- linear-gradient(135deg,#f8eee5,#f1dce0);
-}
-.petal{
- position:fixed;top:-30px;z-index:2;pointer-events:none;
- color:#c2185b;opacity:.35;
- animation:fall linear infinite;
-}
-@keyframes fall{
- to{transform:translateY(110vh) rotate(300deg);opacity:0}
-}
-.hero{
- min-height:100svh;padding:65px 22px;
- display:flex;flex-direction:column;align-items:center;
- justify-content:center;text-align:center;position:relative;
- overflow:hidden;
- background:linear-gradient(145deg,#f5e4dcdd,#f5d8e3dd);
-}
-.hero:before,.hero:after{
- content:"";position:absolute;border:1px solid #c2185b35;
- border-radius:50%;width:300px;height:300px;
- animation:pulse 7s ease-in-out infinite;
-}
-.hero:after{width:390px;height:390px;animation-delay:2s}
-@keyframes pulse{50%{transform:scale(1.12);opacity:.3}}
-.eyebrow{
- letter-spacing:5px;text-transform:uppercase;
- color:var(--pink);font-size:10px;font-weight:600;
- animation:fade 1.5s both;
-}
-h1,h2,h3{font-family:'Cormorant Garamond',serif}
-.hero h1{
- position:relative;margin:25px 0 12px;
- font-size:clamp(55px,14vw,88px);line-height:.92;
- font-weight:600;color:var(--deep);
- text-shadow:2px 5px 18px #9e315044;
- animation:rise 1.3s .2s both;
-}
-.hero .intro{
- font-family:'Cormorant Garamond',serif;
- font-size:23px;line-height:1.6;color:#714354;
- animation:rise 1.3s .5s both;
-}
-.scroll{
- margin-top:35px;color:var(--pink);font-size:10px;
- letter-spacing:3px;animation:bob 2s infinite;
-}
-@keyframes bob{50%{transform:translateY(8px)}}
-@keyframes rise{
- from{opacity:0;transform:translateY(35px)}
- to{opacity:1;transform:translateY(0)}
-}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-section{
- max-width:760px;margin:auto;padding:95px 25px;
-}
-.card{
- position:relative;padding:38px 27px;
- border:1px solid #c2185b26;border-radius:5px;
- background:linear-gradient(145deg,#fffaf5eF,#f8e7e8eF);
- box-shadow:0 18px 50px #8e17481b,0 3px 10px #8e174812;
- overflow:hidden;
-}
-.card:before{
- content:"";position:absolute;top:0;left:0;
- width:5px;height:100%;background:linear-gradient(var(--pink),#e9a8bb);
-}
-.section-no{
- color:var(--pink);font-size:10px;
- letter-spacing:4px;font-weight:600;
-}
-h2{
- font-size:clamp(39px,10vw,55px);
- color:var(--deep);margin:13px 0 23px;
- line-height:1;text-shadow:1px 3px 12px #9e315022;
-}
-.rule{
- width:55px;height:2px;
- background:linear-gradient(90deg,var(--pink),#e9a8bb);
- margin:25px 0;
-}
-.copy{
- white-space:pre-line;font-size:14px;
- line-height:2.05;color:#694c59;
-}
-.copy strong{color:var(--deep);font-weight:600}
-.quote{
- margin:30px 0 0;padding:20px;
- border-left:2px solid var(--pink);
- background:#f5dce4;color:var(--deep);
- font-family:'Cormorant Garamond',serif;
- font-size:25px;font-weight:600;
-}
-.last{
- text-align:center;
- background:linear-gradient(145deg,#f7dce5,#f5e8dd);
-}
-.last .card:before{display:none}
-.last h2{font-size:52px}
-.birthday{
- color:var(--pink);font-family:'Cormorant Garamond',serif;
- font-weight:700;font-size:30px;line-height:1.35;
- text-shadow:1px 3px 12px #c2185b35;
-}
-footer{
- text-align:center;padding:55px 20px 70px;
- color:var(--deep);font-family:'Cormorant Garamond',serif;
- font-size:25px;
-}
-.reveal{
- opacity:0;transform:translateY(35px);
- transition:opacity .9s ease,transform .9s ease;
-}
-.reveal.show{opacity:1;transform:translateY(0)}
-@media(min-width:650px){
- section{padding:110px 35px}
- .card{padding:55px 60px}
- .copy{font-size:16px}
-}
-@media(prefers-reduced-motion:reduce){
- *,*:before,*:after{animation:none!important;transition:none!important}
- .reveal{opacity:1;transform:none}
-}
-</style>
-</head>
-<body>
-
-<div class="hero">
- <div class="eyebrow">a little surprise, made with love</div>
- <h1>meri jaan,<br>this is for you.</h1>
- <div class="intro">
- i love you so much<br>
- my favourite person<br>
- the best person for me<br>
- the bestest man for me<br>
- aur meri sabse pyaari khwahish ♡
- </div>
- <div class="scroll">SCROLL TO OPEN ↓</div>
-</div>
-
-<section class="reveal">
- <div class="card">
-  <div class="section-no">01 — A LITTLE NOTE FOR YOU</div>
-  <h2>A little note for you</h2>
-  <div class="rule"></div>
-  <div class="copy">meri jaan,
-
-main chahti thi ke tumhara birthday thora special bana sakun, chahe hum abhi door hain... isliye ye choti si website banayi hai, sirf tumhare liye 🥹
-
-I want you to know how much I appreciate you. Tumhari choti choti efforts, tumhara time, tumhari mehnat... main sab notice karti hoon.
-
-I am genuinely so proud of how hard you work. Mujhe tumhari potential par bohat yaqeen hai. I know tum bohat kuch kar sakte ho, aur main hamesha tumhare liye dua karti hoon.
-
-Tumhare paas jo bhi ho ya na ho, achay waqt mein ya mushkil waqt mein, main tumhare saath rehna chahti hoon... bas Allah ne chaha toh 🤍
-
-I believe in you, I trust you, and I will always want to see you happy and successful.
-
-Allah tumhein woh sab de jo tumhare dil mein hai 🌷</div>
- </div>
-</section>
-
-<section class="reveal">
- <div class="card">
-  <div class="section-no">02 — THINGS I ADORE ABOUT YOU</div>
-  <h2>Things I adore about you</h2>
-  <div class="rule"></div>
-  <div class="copy">tumhara subah sabse pehle message karna... assalamualaikum, good morning, kya haal hai... mujhe feel karwata hai ke tum mujhe yaad karte ho 🥹
-
-meri narazgi, gussa, nakhre aur kabhi kabhi meri badtameezi tak bardasht kar lena...
-
-main tumhein tum kehti hoon aur tum mujhe aap... pata nahi kyun, mujhe ye bohat pyaara lagta hai 😭
-
-tumhari honesty... tum sach bolte ho chahe us sach mein tum khud hi kyun na galat lag rahe ho. Tumhari loyalty aur trustworthiness mere liye bohat matter karti hai.
-
-tum doosre ladkon jaise nahi ho... tum ek achay insaan ho, family ko importance dete ho, relationships banana aur nibhana jaante ho. Auraton aur baron ki izzat karte ho, gusse mein bhi respect nahi bhoolte.
-
-meri opinions, meri marzi aur mera career tumhare liye important hain. Tum meri wishes ki respect karte ho aur mujhe support karte ho.
-
-aur jab main roti hui tumse baat shuru karti hoon, tum kisi na kisi tarah mujhe hansaa dete ho... chahe situation kitni bhi mushkil kyun na ho 🥹
-
-tum kisi gem ki tarah nahi ho... YOU ARE A GEM... bilkul apni jagah ek gem... aur meri nazron mein tumse zyada qeemti koi nahi 💗🌷</div>
- </div>
-</section>
-
-<section class="reveal">
- <div class="card">
-  <div class="section-no">03 — THINGS I WANT YOU TO KNOW</div>
-  <h2>Things I want you to know</h2>
-  <div class="rule"></div>
-  <div class="copy">tum mere liye bohat, bohat special ho... main ne shayad kabhi kisi cheez ya kisi insaan ko itna nahi chaha jitna tumhein chahti hoon, tumhare saath rehna chahti hoon aur tumhein khush dekhna chahti hoon.
-
-jab main Allah se dua karti hoon ke woh tumhein mere liye behtareen banaye, toh ye bhi dua karti hoon ke mujhe tumhare liye behtareen banaye... main tumhara sukoon banna chahti hoon, tumhein kabhi hurt nahi karna chahti.
-
-jab tum travel karte ho toh fikr hoti rehti hai... khana khaya hoga? kahan ho? ghar safely pohanch gaye? Allah se bas tumhari hifazat ki dua karti rehti hoon.
-
-aur mujhe bilkul acha nahi lagta jab tum cold drinks peete ho 😭 tumhari health mere liye important hai... main chahti hoon tum healthy raho aur khush raho.
-
-tumhare saath mujhe sukoon milta hai. kabhi kabhi lagta hai agar tum mil jao toh mujhe aur kuch nahi chahiye... bas Allah mujhe ye blessing de aur mujhe zindagi bhar iska shukar ada karne wala banaye.
-
-aur meri dua sirf apne liye nahi... agar kabhi main tumhari zindagi mein na bhi rahun, tab bhi tum hamesha khush rehna. Tumhare bachpan ke saare dukh khatam hon, tum hamesha muskurate raho, log tumhari izzat karein aur tum Allah ke aur qareeb ho jao.
-
-meri sabse bari dua tumhari hidayat hai... Allah tumhein apna pasandeeda banda banaye, tumse raazi ho jaye.
-
-tum kuch bhi kar sakte ho... you are a wonderful person, and I am so, so proud of you 🥹🤍</div>
- </div>
-</section>
-
-<section class="reveal last">
- <div class="card">
-  <div class="section-no">04 — ONE LAST THING</div>
-  <h2>One last thing...</h2>
-  <div class="rule" style="margin:25px auto"></div>
-  <div class="copy">aur bas meri jaan, aakhir mein tumhein birthday ki bohat bohat mubarak ho...
-
-Allah tumhari zindagi ko hamesha khushiyon se bhar de, tumhare har achay khwab ko poora kare, tumhein woh sab kuch de jo tumhara dil chahta hai... tum hamesha hanste muskurate raho 🤍
-
-meri ek choti si khwahish hai... ke tumhari saari birthdays mere saath guzrein... main tumhare paas hoon, tumhara sar kha rahi hoon aur tum mujhe bardasht kar rahe ho 😭💗
-
-Allah se dua hai ke meri ye khwahish bhi qabool ho jaye...
-
-apna khayal rakha karo aur bohat zyada khush raha karo. Tumhara ek pagal sa insaan hai jo tumhari bohat fikr karta hai aur tumhare liye bohat duaein karta hai 🥹</div>
-  <div class="rule" style="margin:30px auto"></div>
-  <div class="birthday">
-   AT LASTTTT,<br>
-   HAPPY HAPPY HAPPY BIRTHDAY<br>
-   MERI JAANNN 😭💗🌷<br>
-   YOU ARE THE BESTESTTT<br>
-   MERA SAB KUCH 🫂
-  </div>
-  <p class="copy">aur dua karo ke tumhari saari birthdays mere saath guzrein aur main hamesha tumhara sar khati rahun, tumhein tang karti rahun 😭💗</p>
- </div>
-</section>
-
-<footer>made with all my love ♡</footer>
-
-<script>
-const observer=new IntersectionObserver(entries=>{
- entries.forEach(entry=>{
-  if(entry.isIntersecting){
-   entry.target.classList.add('show');
-   observer.unobserve(entry.target);
-  }
- });
-},{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-
-for(let i=0;i<13;i++){
- const p=document.createElement('div');
- p.className='petal';
- p.textContent='✿';
- p.style.left=Math.random()*100+'vw';
- p.style.animationDuration=(9+Math.random()*12)+'s';
- p.style.animationDelay=(-Math.random()*18)+'s';
- p.style.fontSize=(12+Math.random()*12)+'px';
- document.body.appendChild(p);
-}
-</script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>For My Favourite Person ♡</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
- --pink:#c2185b;
- --deep:#8e1748;
- --rose:#e7a1b6;
- --beige:#f3e7dc;
- --cream:#fff9f3;
- --ink:#49313b;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- margin:0;background:var(--beige);color:var(--ink);
- font-family:'DM Sans',sans-serif;
- overflow-x:hidden;
-}
-body:before{
- content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
- background:radial-gradient(ellipse at 15% 15%,#f8cbd8 0,transparent 40%),
- radial-gradient(ellipse at 85% 75%,#e9b9c8 0,transparent 38%),
- linear-gradient(135deg,#f8eee5,#f1dce0);
-}
-.petal{
- position:fixed;top:-30px;z-index:2;pointer-events:none;
- color:#c2185b;opacity:.35;
- animation:fall linear infinite;
-}
-@keyframes fall{
- to{transform:translateY(110vh) rotate(300deg);opacity:0}
-}
-.hero{
- min-height:100svh;padding:65px 22px;
- display:flex;flex-direction:column;align-items:center;
- justify-content:center;text-align:center;position:relative;
- overflow:hidden;
- background:linear-gradient(145deg,#f5e4dcdd,#f5d8e3dd);
-}
-.hero:before,.hero:after{
- content:"";position:absolute;border:1px solid #c2185b35;
- border-radius:50%;width:300px;height:300px;
- animation:pulse 7s ease-in-out infinite;
-}
-.hero:after{width:390px;height:390px;animation-delay:2s}
-@keyframes pulse{50%{transform:scale(1.12);opacity:.3}}
-.eyebrow{
- letter-spacing:5px;text-transform:uppercase;
- color:var(--pink);font-size:10px;font-weight:600;
- animation:fade 1.5s both;
-}
-h1,h2,h3{font-family:'Cormorant Garamond',serif}
-.hero h1{
- position:relative;margin:25px 0 12px;
- font-size:clamp(55px,14vw,88px);line-height:.92;
- font-weight:600;color:var(--deep);
- text-shadow:2px 5px 18px #9e315044;
- animation:rise 1.3s .2s both;
-}
-.hero .intro{
- font-family:'Cormorant Garamond',serif;
- font-size:23px;line-height:1.6;color:#714354;
- animation:rise 1.3s .5s both;
-}
-.scroll{
- margin-top:35px;color:var(--pink);font-size:10px;
- letter-spacing:3px;animation:bob 2s infinite;
-}
-@keyframes bob{50%{transform:translateY(8px)}}
-@keyframes rise{
- from{opacity:0;transform:translateY(35px)}
- to{opacity:1;transform:translateY(0)}
-}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-section{
- max-width:760px;margin:auto;padding:95px 25px;
-}
-.card{
- position:relative;padding:38px 27px;
- border:1px solid #c2185b26;border-radius:5px;
- background:linear-gradient(145deg,#fffaf5eF,#f8e7e8eF);
- box-shadow:0 18px 50px #8e17481b,0 3px 10px #8e174812;
- overflow:hidden;
-}
-.card:before{
- content:"";position:absolute;top:0;left:0;
- width:5px;height:100%;background:linear-gradient(var(--pink),#e9a8bb);
-}
-.section-no{
- color:var(--pink);font-size:10px;
- letter-spacing:4px;font-weight:600;
-}
-h2{
- font-size:clamp(39px,10vw,55px);
- color:var(--deep);margin:13px 0 23px;
- line-height:1;text-shadow:1px 3px 12px #9e315022;
-}
-.rule{
- width:55px;height:2px;
- background:linear-gradient(90deg,var(--pink),#e9a8bb);
- margin:25px 0;
-}
-.copy{
- white-space:pre-line;font-size:14px;
- line-height:2.05;color:#694c59;
-}
-.copy strong{color:var(--deep);font-weight:600}
-.quote{
- margin:30px 0 0;padding:20px;
- border-left:2px solid var(--pink);
- background:#f5dce4;color:var(--deep);
- font-family:'Cormorant Garamond',serif;
- font-size:25px;font-weight:600;
-}
-.last{
- text-align:center;
- background:linear-gradient(145deg,#f7dce5,#f5e8dd);
-}
-.last .card:before{display:none}
-.last h2{font-size:52px}
-.birthday{
- color:var(--pink);font-family:'Cormorant Garamond',serif;
- font-weight:700;font-size:30px;line-height:1.35;
- text-shadow:1px 3px 12px #c2185b35;
-}
-footer{
- text-align:center;padding:55px 20px 70px;
- color:var(--deep);font-family:'Cormorant Garamond',serif;
- font-size:25px;
-}
-.reveal{
- opacity:0;transform:translateY(35px);
- transition:opacity .9s ease,transform .9s ease;
-}
-.reveal.show{opacity:1;transform:translateY(0)}
-@media(min-width:650px){
- section{padding:110px 35px}
- .card{padding:55px 60px}
- .copy{font-size:16px}
-}
-@media(prefers-reduced-motion:reduce){
- *,*:before,*:after{animation:none!important;transition:none!important}
- .reveal{opacity:1;transform:none}
-}
-</style>
-</head>
-<body>
-
-<div class="hero">
- <div class="eyebrow">a little surprise, made with love</div>
- <h1>meri jaan,<br>this is for you.</h1>
- <div class="intro">
- i love you so much<br>
- my favourite person<br>
- the best person for me<br>
- the bestest man for me<br>
- aur meri sabse pyaari khwahish ♡
- </div>
- <div class="scroll">SCROLL TO OPEN ↓</div>
-</div>
-
-<section class="reveal">
- <div class="card">
-  <div class="section-no">01 — A LITTLE NOTE FOR YOU</div>
-  <h2>A little note for you</h2>
-  <div class="rule"></div>
-  <div class="copy">meri jaan,
-
-main chahti thi ke tumhara birthday thora special bana sakun, chahe hum abhi door hain... isliye ye choti si website banayi hai, sirf tumhare liye 🥹
-
-I want you to know how much I appreciate you. Tumhari choti choti efforts, tumhara time, tumhari mehnat... main sab notice karti hoon.
-
-I am genuinely so proud of how hard you work. Mujhe tumhari potential par bohat yaqeen hai. I know tum bohat kuch kar sakte ho, aur main hamesha tumhare liye dua karti hoon.
-
-Tumhare paas jo bhi ho ya na ho, achay waqt mein ya mushkil waqt mein, main tumhare saath rehna chahti hoon... bas Allah ne chaha toh 🤍
-
-I believe in you, I trust you, and I will always want to see you happy and successful.
-
-Allah tumhein woh sab de jo tumhare dil mein hai 🌷</div>
- </div>
-</section>
-
-<section class="reveal">
- <div class="card">
-  <div class="section-no">02 — THINGS I ADORE ABOUT YOU</div>
-  <h2>Things I adore about you</h2>
-  <div class="rule"></div>
-  <div class="copy">tumhara subah sabse pehle message karna... assalamualaikum, good morning, kya haal hai... mujhe feel karwata hai ke tum mujhe yaad karte ho 🥹
-
-meri narazgi, gussa, nakhre aur kabhi kabhi meri badtameezi tak bardasht kar lena...
-
-main tumhein tum kehti hoon aur tum mujhe aap... pata nahi kyun, mujhe ye bohat pyaara lagta hai 😭
-
-tumhari honesty... tum sach bolte ho chahe us sach mein tum khud hi kyun na galat lag rahe ho. Tumhari loyalty aur trustworthiness mere liye bohat matter karti hai.
-
-tum doosre ladkon jaise nahi ho... tum ek achay insaan ho, family ko importance dete ho, relationships banana aur nibhana jaante ho. Auraton aur baron ki izzat karte ho, gusse mein bhi respect nahi bhoolte.
-
-meri opinions, meri marzi aur mera career tumhare liye important hain. Tum meri wishes ki respect karte ho aur mujhe support karte ho.
-
-aur jab main roti hui tumse baat shuru karti hoon, tum kisi na kisi tarah mujhe hansaa dete ho... chahe situation kitni bhi mushkil kyun na ho 🥹
-
-tum kisi gem ki tarah nahi ho... YOU ARE A GEM... bilkul apni jagah ek gem... aur meri nazron mein tumse zyada qeemti koi nahi 💗🌷</div>
- </div>
-</section>
-
-<section class="reveal">
- <div class="card">
-  <div class="section-no">03 — THINGS I WANT YOU TO KNOW</div>
-  <h2>Things I want you to know</h2>
-  <div class="rule"></div>
-  <div class="copy">tum mere liye bohat, bohat special ho... main ne shayad kabhi kisi cheez ya kisi insaan ko itna nahi chaha jitna tumhein chahti hoon, tumhare saath rehna chahti hoon aur tumhein khush dekhna chahti hoon.
-
-jab main Allah se dua karti hoon ke woh tumhein mere liye behtareen banaye, toh ye bhi dua karti hoon ke mujhe tumhare liye behtareen banaye... main tumhara sukoon banna chahti hoon, tumhein kabhi hurt nahi karna chahti.
-
-jab tum travel karte ho toh fikr hoti rehti hai... khana khaya hoga? kahan ho? ghar safely pohanch gaye? Allah se bas tumhari hifazat ki dua karti rehti hoon.
-
-aur mujhe bilkul acha nahi lagta jab tum cold drinks peete ho 😭 tumhari health mere liye important hai... main chahti hoon tum healthy raho aur khush raho.
-
-tumhare saath mujhe sukoon milta hai. kabhi kabhi lagta hai agar tum mil jao toh mujhe aur kuch nahi chahiye... bas Allah mujhe ye blessing de aur mujhe zindagi bhar iska shukar ada karne wala banaye.
-
-aur meri dua sirf apne liye nahi... agar kabhi main tumhari zindagi mein na bhi rahun, tab bhi tum hamesha khush rehna. Tumhare bachpan ke saare dukh khatam hon, tum hamesha muskurate raho, log tumhari izzat karein aur tum Allah ke aur qareeb ho jao.
-
-meri sabse bari dua tumhari hidayat hai... Allah tumhein apna pasandeeda banda banaye, tumse raazi ho jaye.
-
-tum kuch bhi kar sakte ho... you are a wonderful person, and I am so, so proud of you 🥹🤍</div>
- </div>
-</section>
-
-<section class="reveal last">
- <div class="card">
-  <div class="section-no">04 — ONE LAST THING</div>
-  <h2>One last thing...</h2>
-  <div class="rule" style="margin:25px auto"></div>
-  <div class="copy">aur bas meri jaan, aakhir mein tumhein birthday ki bohat bohat mubarak ho...
-
-Allah tumhari zindagi ko hamesha khushiyon se bhar de, tumhare har achay khwab ko poora kare, tumhein woh sab kuch de jo tumhara dil chahta hai... tum hamesha hanste muskurate raho 🤍
-
-meri ek choti si khwahish hai... ke tumhari saari birthdays mere saath guzrein... main tumhare paas hoon, tumhara sar kha rahi hoon aur tum mujhe bardasht kar rahe ho 😭💗
-
-Allah se dua hai ke meri ye khwahish bhi qabool ho jaye...
-
-apna khayal rakha karo aur bohat zyada khush raha karo. Tumhara ek pagal sa insaan hai jo tumhari bohat fikr karta hai aur tumhare liye bohat duaein karta hai 🥹</div>
-  <div class="rule" style="margin:30px auto"></div>
-  <div class="birthday">
-   AT LASTTTT,<br>
-   HAPPY HAPPY HAPPY BIRTHDAY<br>
-   MERI JAANNN 😭💗🌷<br>
-   YOU ARE THE BESTESTTT<br>
-   MERA SAB KUCH 🫂
-  </div>
-  <p class="copy">aur dua karo ke tumhari saari birthdays mere saath guzrein aur main hamesha tumhara sar khati rahun, tumhein tang karti rahun 😭💗</p>
- </div>
-</section>
-
-<footer>made with all my love ♡</footer>
-
-<script>
-const observer=new IntersectionObserver(entries=>{
- entries.forEach(entry=>{
-  if(entry.isIntersecting){
-   entry.target.classList.add('show');
-   observer.unobserve(entry.target);
-  }
- });
-},{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-
-for(let i=0;i<13;i++){
- const p=document.createElement('div');
- p.className='petal';
- p.textContent='✿';
- p.style.left=Math.random()*100+'vw';
- p.style.animationDuration=(9+Math.random()*12)+'s';
- p.style.animationDelay=(-Math.random()*18)+'s';
- p.style.fontSize=(12+Math.random()*12)+'px';
- document.body.appendChild(p);
-}
-</script>
 </body>
 </html>
