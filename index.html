@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,14 +13,14 @@
 
 <style>
 :root{
- --pink:#b92f63;
- --rose:#e47b9e;
- --deep:#681333;
- --wine:#3f0c25;
- --blush:#f5cbd9;
- --cream:#fff8f5;
- --gold:#b78b60;
- --ink:#573344;
+ --pink:#d65b83;
+ --rose:#ed9bb4;
+ --deep:#791b40;
+ --wine:#57152f;
+ --blush:#f8dce5;
+ --cream:#fff9f5;
+ --gold:#bd936d;
+ --ink:#644452;
 }
 
 *{box-sizing:border-box}
@@ -30,7 +31,7 @@ body{
  margin:0;
  color:var(--ink);
  font-family:'DM Sans',sans-serif;
- background:#f3d5df;
+ background:#f8e7e7;
  overflow-x:hidden;
 }
 
@@ -40,10 +41,10 @@ body:before{
  inset:0;
  z-index:-3;
  background:
- radial-gradient(ellipse at 12% 12%,#e9a3bd 0%,transparent 42%),
- radial-gradient(ellipse at 88% 52%,#d98ba9 0%,transparent 43%),
- radial-gradient(ellipse at 50% 100%,#c97899 0%,transparent 48%),
- linear-gradient(145deg,#f8dce5,#eac0d0,#f0d5d8);
+ radial-gradient(ellipse at 15% 15%,#f8c5d5 0%,transparent 42%),
+ radial-gradient(ellipse at 85% 55%,#f2c4d4 0%,transparent 43%),
+ radial-gradient(ellipse at 50% 100%,#e9b6c9 0%,transparent 45%),
+ linear-gradient(145deg,#fff1eb,#f4dce5,#f8e8dc);
 }
 
 body:after{
@@ -52,13 +53,13 @@ body:after{
  inset:0;
  z-index:-2;
  pointer-events:none;
- opacity:.16;
- background-image:radial-gradient(#713149 0.6px,transparent .6px);
+ opacity:.19;
+ background-image:radial-gradient(#9d526a 0.6px,transparent .6px);
  background-size:17px 17px;
 }
 
 ::selection{
- background:#bd4775;
+ background:#e8a1b8;
  color:#fff;
 }
 
@@ -69,7 +70,7 @@ body:after{
  top:-40px;
  z-index:5;
  pointer-events:none;
- color:#a92b5d;
+ color:#c94e7b;
  opacity:.36;
  animation:fall linear infinite;
 }
@@ -88,7 +89,7 @@ body:after{
  bottom:-40px;
  z-index:4;
  pointer-events:none;
- color:#a92b5d;
+ color:#c94e7b;
  opacity:0;
  animation:floatHeart linear infinite;
 }
@@ -104,7 +105,7 @@ body:after{
 
 .sparkle{
  position:absolute;
- color:#b78b60;
+ color:#c79b73;
  animation:twinkle 3s ease-in-out infinite;
  pointer-events:none;
 }
@@ -127,14 +128,14 @@ body:after{
  position:relative;
  overflow:hidden;
  background:
- radial-gradient(ellipse at center,#fff3f0bb,transparent 70%),
- linear-gradient(145deg,#eab7cacc,#d98eaccb);
+ radial-gradient(ellipse at center,#fff7f1aa,transparent 70%),
+ linear-gradient(145deg,#f8dfe5cc,#f5d6e2cc);
 }
 
 .hero:before,.hero:after{
  content:"";
  position:absolute;
- border:1px solid #9d315f66;
+ border:1px solid #bd547044;
  border-radius:50%;
  width:290px;
  height:290px;
@@ -176,7 +177,7 @@ body:after{
  color:var(--wine);
  font-weight:600;
  margin:28px 0 15px;
- text-shadow:0 5px 25px #7f174640;
+ text-shadow:0 5px 25px #a53c6240;
  animation:heroRise 1.4s .2s both;
 }
 
@@ -192,7 +193,7 @@ body:after{
  font-family:'Cormorant Garamond',serif;
  font-size:clamp(20px,5vw,25px);
  line-height:1.65;
- color:#603044;
+ color:#744256;
  animation:heroRise 1.5s .5s both;
 }
 
@@ -263,13 +264,13 @@ section{
 .card{
  position:relative;
  padding:40px 27px;
- border:1px solid #a94a705e;
+ border:1px solid #bd718c55;
  border-radius:16px;
  background:
- linear-gradient(145deg,#fff8f5f5,#f5dce6f5);
+ linear-gradient(145deg,#fffaf7f2,#fbe9ecf2);
  box-shadow:
- 0 20px 65px #6813332b,
- 0 5px 15px #68133318,
+ 0 20px 65px #87324c20,
+ 0 5px 15px #87324c12,
  inset 0 1px 0 #ffffff;
  overflow:hidden;
 }
@@ -278,7 +279,7 @@ section{
  content:"";
  position:absolute;
  inset:9px;
- border:1px solid #c77e9a75;
+ border:1px solid #d6a0ae65;
  border-radius:11px;
  pointer-events:none;
 }
@@ -289,7 +290,7 @@ section{
  right:19px;
  top:16px;
  font-size:29px;
- color:#c56a8b;
+ color:#d78aa3;
  opacity:.48;
 }
 
@@ -326,7 +327,7 @@ h2{
  white-space:pre-line;
  font-size:14px;
  line-height:2.05;
- color:#593b4b;
+ color:#694b59;
 }
 
 .copy .special{
@@ -336,8 +337,8 @@ h2{
 /* REVEAL ANIMATION */
 
 .reveal{
- opacity:1;
- transform:none;
+ opacity:0;
+ transform:translateY(45px) scale(.98);
  transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1);
 }
 
@@ -354,7 +355,7 @@ h2{
 
 .last .card{
  background:
- radial-gradient(ellipse at top,#fff0f3,#efc3d4 75%);
+ radial-gradient(ellipse at top,#fff4f4,#f8dce6 75%);
 }
 
 .last .card:after{
@@ -372,13 +373,13 @@ h2{
  line-height:1.55;
  font-weight:600;
  color:var(--deep);
- text-shadow:0 3px 18px #a8175030;
+ text-shadow:0 3px 18px #c2185b30;
  animation:birthdayGlow 3s ease-in-out infinite;
 }
 
 @keyframes birthdayGlow{
- 0%,100%{text-shadow:0 3px 12px #a8175020}
- 50%{text-shadow:0 3px 25px #a8175065}
+ 0%,100%{text-shadow:0 3px 12px #c2185b20}
+ 50%{text-shadow:0 3px 25px #c2185b65}
 }
 
 .birthday .script{
@@ -410,56 +411,7 @@ footer small{
  font-size:9px;
  letter-spacing:3px;
  margin-top:10px;
- color:#87506a;
-}
-
-/* MUSIC PLAYER */
-
-.music-player{
- position:fixed;
- right:16px;
- bottom:16px;
- z-index:20;
- display:flex;
- align-items:center;
- gap:10px;
- padding:10px 14px 10px 10px;
- border:1px solid #ffffffa8;
- border-radius:999px;
- background:linear-gradient(135deg,#74183fef,#a82d60ed);
- box-shadow:0 8px 28px #57152f45,inset 0 1px 0 #ffffff45;
- color:#fff8f7;
- backdrop-filter:blur(12px);
- -webkit-backdrop-filter:blur(12px);
- font-family:'DM Sans',sans-serif;
-}
-
-.music-toggle{
- width:38px;
- height:38px;
- border:1px solid #ffffff70;
- border-radius:50%;
- background:#ffffff20;
- color:white;
- font-size:15px;
- cursor:pointer;
- display:grid;
- place-items:center;
-}
-
-.music-label{
- font-size:10px;
- letter-spacing:1.2px;
- font-weight:600;
- white-space:nowrap;
-}
-
-.music-player.playing .music-toggle{
- animation:musicPulse 1.8s ease-in-out infinite;
-}
-
-@keyframes musicPulse{
- 50%{box-shadow:0 0 0 6px #ffffff20}
+ color:#976075;
 }
 
 /* MOBILE */
@@ -473,7 +425,6 @@ footer small{
 @media(max-width:380px){
  .card{padding:35px 22px}
  .hero .intro{font-size:19px}
- .music-player{right:10px;bottom:10px}
 }
 
 @media(prefers-reduced-motion:reduce){
@@ -731,8 +682,53 @@ tumhara sar khati rahun, tumhein tang karti rahun aur tumhari jaan bani rahun...
  <small>FOR MY FAVOURITE PERSON · ALWAYS</small>
 </footer>
 
-<div class="music-player" id="musicPlayer">
- <button class="music-toggle" id="musicToggle" type="button" aria-label="Play music">▶</button>
- <span class="music-label" id="musicLabel">A LITTLE MUSIC ♡</span>
-</div>
-<audio id="birthdayMusic" controls loop preload="metadata" src="data:audio/mpeg;base64,SUQzBAAAAAACIFRYWFgAAAASAAADbWFqb3JfYnJhbmQAaXNvbQBUWFhYAAAAEwAAA21pbm9yX3ZlcnNpb2
+
+<script>
+
+// SCROLL REVEAL
+
+const observer = new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('show');
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+
+document.querySelectorAll('.reveal').forEach(el=>{
+ observer.observe(el);
+});
+
+
+// FALLING PETALS
+
+for(let i=0;i<18;i++){
+ const p=document.createElement('div');
+ p.className='petal';
+ p.textContent=['✿','❀','♡','❁'][Math.floor(Math.random()*4)];
+ p.style.left=Math.random()*100+'vw';
+ p.style.animationDuration=(10+Math.random()*15)+'s';
+ p.style.animationDelay=(-Math.random()*22)+'s';
+ p.style.fontSize=(12+Math.random()*16)+'px';
+ document.body.appendChild(p);
+}
+
+
+// FLOATING HEARTS
+
+for(let i=0;i<9;i++){
+ const h=document.createElement('div');
+ h.className='heart';
+ h.textContent='♡';
+ h.style.left=Math.random()*100+'vw';
+ h.style.animationDuration=(13+Math.random()*14)+'s';
+ h.style.animationDelay=(-Math.random()*22)+'s';
+ h.style.fontSize=(15+Math.random()*17)+'px';
+ document.body.appendChild(h);
+}
+
+</script>
+
+</body>
+</html>
